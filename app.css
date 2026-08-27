@@ -60,6 +60,16 @@ button { font-size: 0.9rem; font-weight: 600; letter-spacing: 0.5px; }
     width: 90px;
 }
 
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.8rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+
 .hero{
     background-image: url("images/banner\ background.png");
     width: 100%;
@@ -440,4 +450,137 @@ footer {
   margin-top: 8px;
   font-size: 0.9rem;
   color: #ccc;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .navbar {
+    background: #2b1a12;
+    padding: 1px 20px;
+      display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .nav-content {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: #2b1a12;
+    position: absolute;
+    top: 70px;
+    left: 0px;
+    padding: 20px;
+    gap: 35px;
+  }
+
+ 
+
+  .nav-content.active {
+    display: flex;
+  }
+
+    .logo {
+        width: 80px;
+        margin: 20px;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 700px;
+    }
+
+    .hero-text {
+        padding: 0 20px;
+    }
+
+    .hero-text h1 {
+        margin-top: 15px;
+        font-size: 1.5rem;
+    }
+
+    .hero-text h2 {
+        margin-top: 22px;
+        font-size: 1.3rem;
+    }
+
+    .menu {
+        height: auto;
+        padding-bottom: 40px;
+        background: #ffffff;
+    }
+
+    .card-content {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+        gap: 30px;
+        width: 90%;
+    }
+
+
+    .card-content2 {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+        width: 90%;
+        gap: 30px;
+    }
+
+    .menu2 {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .card img,
+    .card1 img {
+        height: 250px;
+    }
+
+    .explore {
+        height: 350px;
+    }
+
+    .customer-review {
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .reviewed-cards {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .reviewed-card {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .opening-hours {
+        height: auto;
+        min-height: 450px;
+    }
+
+    .hours-content {
+        width: 100%;
+    }   
+
+    .hours-row {
+        gap: 20px;
+    }
+
+    footer {
+        padding: 40px 20px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        max-width: 100%;
+    }
 }
